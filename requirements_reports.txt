@@ -1,0 +1,25 @@
+# Agent5 Report System Requirements
+# Core data processing
+pandas>=1.5.0
+numpy>=1.20.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# PDF generation
+reportlab>=3.6.0
+pdfkit>=1.0.0
+
+# HTML templating
+jinja2>=3.1.0
+
+# Existing requirements (from original file)
+google-auth==2.23.4
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+google-api-python-client==2.108.0
+
+# Additional utilities
+pathlib2>=2.3.0
+requests>=2.28.0

@@ -1,0 +1,66 @@
+============================================================
+COMPREHENSIVE DOMAIN EXTRACTION REPORT
+============================================================
+
+Organization: wowoutreachbloom.com
+Date: 2025-08-09 07:12:41.255967
+Total messages processed: 2
+
+TOP 50 DOMAINS YOU SEND TO:
+----------------------------------------
+
+TOP 50 DOMAINS SENDING TO YOU:
+----------------------------------------
+  1. microsoft.com                           2 emails
+  2. klwbf.onmicrosoft.com                   1 emails
+  3. bestoutreachbloom.com                   1 emails
+  4. bizzyoutreachbloom.com                  1 emails
+  5. choosedelightlabs.com                   1 emails
+  6. choosedlvry.com                         1 emails
+  7. choosedmrecruiters.com                  1 emails
+  8. chooseinterodigital.com                 1 emails
+  9. choosepinkfish.com                      1 emails
+ 10. chooseseeders.com                       1 emails
+ 11. connectinterodigital.com                1 emails
+ 12. connectseeders.com                      1 emails
+ 13. cooloutreachbloom.com                   1 emails
+ 14. delightlabscentral.com                  1 emails
+ 15. delightlabsdirect.com                   1 emails
+ 16. delightlabsgroup.com                    1 emails
+ 17. delightlabslab.com                      1 emails
+ 18. delightlabslink.com                     1 emails
+ 19. delightlabsplus.com                     1 emails
+ 20. delightlabsteam.com                     1 emails
+ 21. delightlabsworld.com                    1 emails
+ 22. delightlabszone.com                     1 emails
+ 23. discoverfounderslive.com                1 emails
+ 24. dlvryarch.com                           1 emails
+ 25. dlvryaxis.com                           1 emails
+ 26. dlvrybeam.com                           1 emails
+ 27. dlvrycentral.com                        1 emails
+ 28. dlvrycloud.com                          1 emails
+ 29. dlvryconnect.com                        1 emails
+ 30. dlvrycore.com                           1 emails
+ 31. dlvrydawn.com                           1 emails
+ 32. dlvrydirect.com                         1 emails
+ 33. dlvryechos.com                          1 emails
+ 34. dlvryfast.com                           1 emails
+ 35. dlvryflair.com                          1 emails
+ 36. dlvryframe.com                          1 emails
+ 37. dlvryfront.com                          1 emails
+ 38. dlvryglobal.com                         1 emails
+ 39. dlvrygroup.com                          1 emails
+ 40. dlvrylab.com                            1 emails
+ 41. dlvrylift.com                           1 emails
+ 42. dlvryline.com                           1 emails
+ 43. dlvrylink.com                           1 emails
+ 44. dlvryloop.com                           1 emails
+ 45. dlvrymarks.com                          1 emails
+ 46. dlvrymax.com                            1 emails
+ 47. dlvrynests.com                          1 emails
+ 48. dlvrynodes.com                          1 emails
+ 49. dlvrypartner.com                        1 emails
+ 50. dlvrypass.com                           1 emails
+
+Total unique sent domains: 0
+Total unique received domains: 101

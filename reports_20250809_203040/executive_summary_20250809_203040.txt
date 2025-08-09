@@ -1,0 +1,22 @@
+EXECUTIVE SUMMARY - DOMAIN ANALYSIS REPORT
+==================================================
+
+Generated: 2025-08-09 20:30:40
+Organization: wowoutreachbloom.com
+
+Total Sent Emails: 55
+Total Received Emails: 197
+Unique Domains: 119
+
+TOP 10 RECEIVED DOMAINS:
+------------------------------
+ 1. microsoft.com                      33 emails
+ 2. google.com                         18 emails
+ 3. github.com                         12 emails
+ 4. stackoverflow.com                   8 emails
+ 5. linkedin.com                        7 emails
+ 6. salesforce.com                      5 emails
+ 7. amazon.com                          4 emails
+ 8. apple.com                           3 emails
+ 9. oracle.com                          3 emails
+10. adobe.com                           2 emails

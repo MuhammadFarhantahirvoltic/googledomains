@@ -1,0 +1,22 @@
+EXECUTIVE SUMMARY - DOMAIN ANALYSIS REPORT
+==================================================
+
+Generated: 2025-08-09 20:30:46
+Organization: wowoutreachbloom.com
+
+Total Sent Emails: 0
+Total Received Emails: 108
+Unique Domains: 101
+
+TOP 10 RECEIVED DOMAINS:
+------------------------------
+ 1. microsoft.com                       8 emails
+ 2. klwbf.onmicrosoft.com               1 emails
+ 3. bestoutreachbloom.com               1 emails
+ 4. bizzyoutreachbloom.com              1 emails
+ 5. choosedelightlabs.com               1 emails
+ 6. choosedlvry.com                     1 emails
+ 7. choosedmrecruiters.com              1 emails
+ 8. chooseinterodigital.com             1 emails
+ 9. choosepinkfish.com                  1 emails
+10. chooseseeders.com                   1 emails

@@ -1,0 +1,133 @@
+======================================================================
+COMPLETE DOMAIN CONSOLIDATION REPORT
+======================================================================
+
+Report Generated: 2025-08-09 21:01:50.518357
+Organization: wowoutreachbloom.com
+
+PROCESSING STATISTICS:
+----------------------------------------
+Files Processed: 11
+  CSV Files: 7
+  JSON Files: 2
+  TXT Files: 2
+Total Entries Processed: 7,157
+Unique Domains Found: 2,983
+
+DOMAINS BY CATEGORY:
+----------------------------------------
+Business/Corporate               2558 (85.8%)
+Marketing/Outreach                217 (7.3%)
+Organization/Non-Profit           110 (3.7%)
+Financial Services                 37 (1.2%)
+Country-Specific                   21 (0.7%)
+Healthcare                         13 (0.4%)
+Public Email Provider              12 (0.4%)
+Microsoft Services                 11 (0.4%)
+Education                           4 (0.1%)
+
+TOP 50 DOMAINS BY TOTAL ACTIVITY:
+----------------------------------------
+  1. dlvrydirect.com                               104 [Marketing/Outreach]
+  2. meetpinkfish.com                              104 [Business/Corporate]
+  3. choosedlvry.com                               102 [Marketing/Outreach]
+  4. chooseseeders.com                             102 [Marketing/Outreach]
+  5. dmrecruiterscloud.com                         102 [Marketing/Outreach]
+  6. bizzyoutreachbloom.com                        102 [Marketing/Outreach]
+  7. dlvrylink.com                                 102 [Marketing/Outreach]
+  8. dlvryspot.com                                 102 [Marketing/Outreach]
+  9. dlvryworld.com                                102 [Marketing/Outreach]
+ 10. dlvrywins.com                                 102 [Marketing/Outreach]
+ 11. bestoutreachbloom.com                         102 [Marketing/Outreach]
+ 12. dmrecruiterspremier.com                       102 [Marketing/Outreach]
+ 13. dmrecruitersone.com                           102 [Marketing/Outreach]
+ 14. connectseeders.com                            102 [Marketing/Outreach]
+ 15. dmrecruitersatwork.com                        102 [Marketing/Outreach]
+ 16. outreachbloomace.com                          100 [Marketing/Outreach]
+ 17. dlvrytech.com                                 100 [Marketing/Outreach]
+ 18. dmrecruiterspeak.com                          100 [Marketing/Outreach]
+ 19. easyoutreachbloom.com                         100 [Marketing/Outreach]
+ 20. fastoutreachbloom.com                         100 [Marketing/Outreach]
+ 21. liveoutreachbloom.com                         100 [Marketing/Outreach]
+ 22. connectinterodigital.com                      100 [Business/Corporate]
+ 23. dmrecruitershub.com                           100 [Marketing/Outreach]
+ 24. dmrecruitersprime.com                         100 [Marketing/Outreach]
+ 25. dmrecruiterstech.com                          100 [Marketing/Outreach]
+ 26. interodigitalpath.com                         100 [Business/Corporate]
+ 27. dlvryfast.com                                 100 [Marketing/Outreach]
+ 28. dlvryplus.com                                 100 [Marketing/Outreach]
+ 29. dlvryway.com                                  100 [Marketing/Outreach]
+ 30. dmrecruitersexperts.com                       100 [Marketing/Outreach]
+ 31. dmrecruitersvision.com                        100 [Marketing/Outreach]
+ 32. findseeders.com                               100 [Marketing/Outreach]
+ 33. interodigitaldirect.com                       100 [Business/Corporate]
+ 34. dmrecruitersreach.com                         100 [Marketing/Outreach]
+ 35. dmrspot.com                                   100 [Business/Corporate]
+ 36. finddlvry.com                                 100 [Marketing/Outreach]
+ 37. findoutreachbloom.com                         100 [Marketing/Outreach]
+ 38. interodigitalfocus.com                        100 [Business/Corporate]
+ 39. meetdelightlabs.com                           100 [Marketing/Outreach]
+ 40. outreachbloomapp.com                          100 [Marketing/Outreach]
+ 41. dlvrypeak.com                                  98 [Marketing/Outreach]
+ 42. meetoutreachbloom.com                          98 [Marketing/Outreach]
+ 43. dlvryzone.com                                  98 [Marketing/Outreach]
+ 44. dmrecruitersadvantage.com                      98 [Marketing/Outreach]
+ 45. dmrecruitersinsights.com                       98 [Marketing/Outreach]
+ 46. interodigitaledge.com                          98 [Business/Corporate]
+ 47. interodigitalsync.com                          98 [Business/Corporate]
+ 48. dmrecruitersstrong.com                         98 [Marketing/Outreach]
+ 49. dmrecruiterswin.com                            98 [Marketing/Outreach]
+ 50. interodigitalpeak.com                          98 [Business/Corporate]
+
+TOP 20 OUTBOUND DOMAINS (SENT TO):
+----------------------------------------
+  1. connectseeders.com                             92
+  2. dmrecruitersatwork.com                         92
+  3. outreachbloomapp.com                           92
+  4. meetpinkfish.com                               90
+  5. dmrecruitersone.com                            90
+  6. meetdelightlabs.com                            90
+  7. outreachbloombase.com                          90
+  8. bestoutreachbloom.com                          88
+  9. dmrecruiterspremier.com                        88
+ 10. dmrecruitersreach.com                          88
+ 11. dmrspot.com                                    88
+ 12. finddlvry.com                                  88
+ 13. findoutreachbloom.com                          88
+ 14. interodigitalfocus.com                         88
+ 15. dlvrywins.com                                  86
+ 16. dlvryfast.com                                  86
+ 17. dlvryplus.com                                  86
+ 18. dlvryway.com                                   86
+ 19. dmrecruitersexperts.com                        86
+ 20. dmrecruitersvision.com                         86
+
+TOP 20 INBOUND DOMAINS (RECEIVED FROM):
+----------------------------------------
+  1. briehost.com                                   80
+  2. microsoft.com                                  64
+  3. em.tec35.com                                   44
+  4. emtny.tec-send5.com                            44
+  5. choosedlvry.com                                40
+  6. dlvrysync.com                                  36
+  7. gmail.com                                      34
+  8. dlvrydirect.com                                30
+  9. dlvrypeak.com                                  28
+ 10. em.tec83.com                                   26
+ 11. jumpoutreachbloom.com                          26
+ 12. outreachbloomace.com                           26
+ 13. chooseseeders.com                              24
+ 14. eventfeeds.com                                 24
+ 15. meetoutreachbloom.com                          24
+ 16. choosepinkfish.com                             22
+ 17. dlvrytech.com                                  22
+ 18. dmrecruitersgroup.com                          22
+ 19. dmrecruiterspeak.com                           22
+ 20. em.tec80.com                                   22
+
+======================================================================
+FILES GENERATED:
+  1. ALL_UNIQUE_DOMAINS_20250809_210150.csv - Complete CSV with all domains
+  2. ALL_UNIQUE_DOMAINS_20250809_210150.json - JSON format for programmatic access
+  3. DOMAIN_CONSOLIDATION_REPORT_20250809_210150.txt - This summary report
+======================================================================

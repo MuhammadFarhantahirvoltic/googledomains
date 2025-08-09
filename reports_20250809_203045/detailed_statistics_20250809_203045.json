@@ -1,0 +1,74 @@
+{
+  "timestamp": "20250809_203045",
+  "generation_date": "2025-08-09T20:30:45.530555",
+  "communication_summary": {
+    "total_sent_emails": 0,
+    "total_received_emails": 108,
+    "total_communications": 108,
+    "communication_ratio": "N/A"
+  },
+  "domain_summary": {
+    "unique_sent_domains": 0,
+    "unique_received_domains": 101,
+    "unique_total_domains": 101,
+    "average_emails_per_sent_domain": 0,
+    "average_emails_per_received_domain": 1.0693069306930694
+  },
+  "top_domains": {
+    "top_sent": [],
+    "top_received": [
+      [
+        "microsoft.com",
+        8
+      ],
+      [
+        "klwbf.onmicrosoft.com",
+        1
+      ],
+      [
+        "bestoutreachbloom.com",
+        1
+      ],
+      [
+        "bizzyoutreachbloom.com",
+        1
+      ],
+      [
+        "choosedelightlabs.com",
+        1
+      ],
+      [
+        "choosedlvry.com",
+        1
+      ],
+      [
+        "choosedmrecruiters.com",
+        1
+      ],
+      [
+        "chooseinterodigital.com",
+        1
+      ],
+      [
+        "choosepinkfish.com",
+        1
+      ],
+      [
+        "chooseseeders.com",
+        1
+      ]
+    ]
+  },
+  "categories": {
+    "Microsoft Services": 9,
+    "Marketing/Outreach": 3,
+    "Business/Other": 96
+  },
+  "risk_assessment": {
+    "Low": 108
+  },
+  "organization_info": {
+    "organization": "wowoutreachbloom.com",
+    "total_messages": "2"
+  }
+}

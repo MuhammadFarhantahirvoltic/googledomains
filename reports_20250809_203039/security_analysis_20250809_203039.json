@@ -1,0 +1,23 @@
+{
+  "analysis_timestamp": "20250809_203039",
+  "total_domains_analyzed": 119,
+  "high_risk_domains": [
+    "suspicious-temp-domain.com"
+  ],
+  "medium_risk_domains": [
+    "unknown-foreign-site.ru"
+  ],
+  "suspicious_patterns": [
+    "suspicious-temp-domain.com"
+  ],
+  "recommendations": [
+    "Immediate attention required for 1 high-risk domains",
+    "Consider blocking or monitoring communications with high-risk domains",
+    "Monitor 1 medium-risk domains for suspicious activity",
+    "Implement email security gateway for better threat protection",
+    "Regular security awareness training for email handling",
+    "Enable advanced threat protection features",
+    "Monitor for unusual communication patterns",
+    "Implement domain allowlist/blocklist policies"
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-09T15:26:45.455951+00:00",
+    "total_domains": 7,
+    "analysis_version": "1.0"
+  },
+  "summary_statistics": {
+    "total_emails": 11,
+    "total_sent": 5,
+    "total_received": 6,
+    "unique_domains": 7,
+    "unique_categories": 7
+  },
+  "top_domains": {
+    "by_total_volume": [
+      {
+        "domain": "company.com",
+        "total_count": 5,
+        "sent_count": 1,
+        "received_count": 4,
+        "unique_senders": 1,
+        "unique_receivers": 4,
+        "category": "Business",
+        "subcategory": "Corporate",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 5.0,
+        "top_senders": [
+          "admin@company.com"
+        ],
+        "top_receivers": [
+          "team@company.com",
+          "devops@company.com",
+          "developer@company.com",
+          "hr@company.com"
+        ]
+      },
+      {
+        "domain": "gmail.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Email_Providers",
+        "subcategory": "Google",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "user@gmail.com"
+        ]
+      },
+      {
+        "domain": "microsoft.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Microsoft_Services",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "colleague@microsoft.com"
+        ]
+      },
+      {
+        "domain": "outreach.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Marketing_Outreach",
+        "subcategory": "Outreach_Platform",
+        "first_seen": "2025-01-15T11:00:00Z",
+        "last_seen": "2025-01-15T11:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "marketing@outreach.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "aws.amazon.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Cloud_Services",
+        "subcategory": "AWS",
+        "first_seen": "2025-01-15T12:00:00Z",
+        "last_seen": "2025-01-15T12:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "noreply@aws.amazon.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "github.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Technology",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T13:00:00Z",
+        "last_seen": "2025-01-15T13:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "support@github.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "linkedin.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Social_Media",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T14:00:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "notifications@linkedin.com"
+        ],
+        "top_receivers": []
+      }
+    ],
+    "by_sent_volume": [
+      {
+        "domain": "company.com",
+        "total_count": 5,
+        "sent_count": 1,
+        "received_count": 4,
+        "unique_senders": 1,
+        "unique_receivers": 4,
+        "category": "Business",
+        "subcategory": "Corporate",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 5.0,
+        "top_senders": [
+          "admin@company.com"
+        ],
+        "top_receivers": [
+          "team@company.com",
+          "devops@company.com",
+          "developer@company.com",
+          "hr@company.com"
+        ]
+      },
+      {
+        "domain": "outreach.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Marketing_Outreach",
+        "subcategory": "Outreach_Platform",
+        "first_seen": "2025-01-15T11:00:00Z",
+        "last_seen": "2025-01-15T11:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "marketing@outreach.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "aws.amazon.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Cloud_Services",
+        "subcategory": "AWS",
+        "first_seen": "2025-01-15T12:00:00Z",
+        "last_seen": "2025-01-15T12:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "noreply@aws.amazon.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "github.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Technology",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T13:00:00Z",
+        "last_seen": "2025-01-15T13:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "support@github.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "linkedin.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Social_Media",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T14:00:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "notifications@linkedin.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "gmail.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Email_Providers",
+        "subcategory": "Google",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "user@gmail.com"
+        ]
+      },
+      {
+        "domain": "microsoft.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Microsoft_Services",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "colleague@microsoft.com"
+        ]
+      }
+    ],
+    "by_received_volume": [
+      {
+        "domain": "company.com",
+        "total_count": 5,
+        "sent_count": 1,
+        "received_count": 4,
+        "unique_senders": 1,
+        "unique_receivers": 4,
+        "category": "Business",
+        "subcategory": "Corporate",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 5.0,
+        "top_senders": [
+          "admin@company.com"
+        ],
+        "top_receivers": [
+          "team@company.com",
+          "devops@company.com",
+          "developer@company.com",
+          "hr@company.com"
+        ]
+      },
+      {
+        "domain": "gmail.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Email_Providers",
+        "subcategory": "Google",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "user@gmail.com"
+        ]
+      },
+      {
+        "domain": "microsoft.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Microsoft_Services",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "colleague@microsoft.com"
+        ]
+      },
+      {
+        "domain": "outreach.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Marketing_Outreach",
+        "subcategory": "Outreach_Platform",
+        "first_seen": "2025-01-15T11:00:00Z",
+        "last_seen": "2025-01-15T11:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "marketing@outreach.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "aws.amazon.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Cloud_Services",
+        "subcategory": "AWS",
+        "first_seen": "2025-01-15T12:00:00Z",
+        "last_seen": "2025-01-15T12:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "noreply@aws.amazon.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "github.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Technology",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T13:00:00Z",
+        "last_seen": "2025-01-15T13:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "support@github.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "linkedin.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Social_Media",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T14:00:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "notifications@linkedin.com"
+        ],
+        "top_receivers": []
+      }
+    ],
+    "by_unique_senders": [
+      {
+        "domain": "company.com",
+        "total_count": 5,
+        "sent_count": 1,
+        "received_count": 4,
+        "unique_senders": 1,
+        "unique_receivers": 4,
+        "category": "Business",
+        "subcategory": "Corporate",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 5.0,
+        "top_senders": [
+          "admin@company.com"
+        ],
+        "top_receivers": [
+          "team@company.com",
+          "devops@company.com",
+          "developer@company.com",
+          "hr@company.com"
+        ]
+      },
+      {
+        "domain": "outreach.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Marketing_Outreach",
+        "subcategory": "Outreach_Platform",
+        "first_seen": "2025-01-15T11:00:00Z",
+        "last_seen": "2025-01-15T11:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "marketing@outreach.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "aws.amazon.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Cloud_Services",
+        "subcategory": "AWS",
+        "first_seen": "2025-01-15T12:00:00Z",
+        "last_seen": "2025-01-15T12:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "noreply@aws.amazon.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "github.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Technology",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T13:00:00Z",
+        "last_seen": "2025-01-15T13:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "support@github.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "linkedin.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Social_Media",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T14:00:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "notifications@linkedin.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "gmail.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Email_Providers",
+        "subcategory": "Google",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "user@gmail.com"
+        ]
+      },
+      {
+        "domain": "microsoft.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Microsoft_Services",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "colleague@microsoft.com"
+        ]
+      }
+    ],
+    "by_unique_receivers": [
+      {
+        "domain": "company.com",
+        "total_count": 5,
+        "sent_count": 1,
+        "received_count": 4,
+        "unique_senders": 1,
+        "unique_receivers": 4,
+        "category": "Business",
+        "subcategory": "Corporate",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 5.0,
+        "top_senders": [
+          "admin@company.com"
+        ],
+        "top_receivers": [
+          "team@company.com",
+          "devops@company.com",
+          "developer@company.com",
+          "hr@company.com"
+        ]
+      },
+      {
+        "domain": "gmail.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Email_Providers",
+        "subcategory": "Google",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "user@gmail.com"
+        ]
+      },
+      {
+        "domain": "microsoft.com",
+        "total_count": 1,
+        "sent_count": 0,
+        "received_count": 1,
+        "unique_senders": 0,
+        "unique_receivers": 1,
+        "category": "Microsoft_Services",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T10:30:00Z",
+        "last_seen": "2025-01-15T10:30:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [],
+        "top_receivers": [
+          "colleague@microsoft.com"
+        ]
+      },
+      {
+        "domain": "outreach.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Marketing_Outreach",
+        "subcategory": "Outreach_Platform",
+        "first_seen": "2025-01-15T11:00:00Z",
+        "last_seen": "2025-01-15T11:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "marketing@outreach.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "aws.amazon.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Cloud_Services",
+        "subcategory": "AWS",
+        "first_seen": "2025-01-15T12:00:00Z",
+        "last_seen": "2025-01-15T12:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "noreply@aws.amazon.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "github.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Technology",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T13:00:00Z",
+        "last_seen": "2025-01-15T13:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "support@github.com"
+        ],
+        "top_receivers": []
+      },
+      {
+        "domain": "linkedin.com",
+        "total_count": 1,
+        "sent_count": 1,
+        "received_count": 0,
+        "unique_senders": 1,
+        "unique_receivers": 0,
+        "category": "Social_Media",
+        "subcategory": "General",
+        "first_seen": "2025-01-15T14:00:00Z",
+        "last_seen": "2025-01-15T14:00:00Z",
+        "average_per_day": 1.0,
+        "top_senders": [
+          "notifications@linkedin.com"
+        ],
+        "top_receivers": []
+      }
+    ]
+  },
+  "category_analysis": {
+    "Business": {
+      "domain_count": 1,
+      "total_emails": 5,
+      "sent_emails": 1,
+      "received_emails": 4,
+      "top_domains": [
+        "company.com"
+      ]
+    },
+    "Email_Providers": {
+      "domain_count": 1,
+      "total_emails": 1,
+      "sent_emails": 0,
+      "received_emails": 1,
+      "top_domains": [
+        "gmail.com"
+      ]
+    },
+    "Microsoft_Services": {
+      "domain_count": 1,
+      "total_emails": 1,
+      "sent_emails": 0,
+      "received_emails": 1,
+      "top_domains": [
+        "microsoft.com"
+      ]
+    },
+    "Marketing_Outreach": {
+      "domain_count": 1,
+      "total_emails": 1,
+      "sent_emails": 1,
+      "received_emails": 0,
+      "top_domains": [
+        "outreach.com"
+      ]
+    },
+    "Cloud_Services": {
+      "domain_count": 1,
+      "total_emails": 1,
+      "sent_emails": 1,
+      "received_emails": 0,
+      "top_domains": [
+        "aws.amazon.com"
+      ]
+    },
+    "Technology": {
+      "domain_count": 1,
+      "total_emails": 1,
+      "sent_emails": 1,
+      "received_emails": 0,
+      "top_domains": [
+        "github.com"
+      ]
+    },
+    "Social_Media": {
+      "domain_count": 1,
+      "total_emails": 1,
+      "sent_emails": 1,
+      "received_emails": 0,
+      "top_domains": [
+        "linkedin.com"
+      ]
+    }
+  },
+  "domain_details": {
+    "company.com": {
+      "domain": "company.com",
+      "total_count": 5,
+      "sent_count": 1,
+      "received_count": 4,
+      "unique_senders": 1,
+      "unique_receivers": 4,
+      "category": "Business",
+      "subcategory": "Corporate",
+      "first_seen": "2025-01-15T10:30:00Z",
+      "last_seen": "2025-01-15T14:00:00Z",
+      "average_per_day": 5.0,
+      "top_senders": [
+        "admin@company.com"
+      ],
+      "top_receivers": [
+        "team@company.com",
+        "devops@company.com",
+        "developer@company.com",
+        "hr@company.com"
+      ]
+    },
+    "gmail.com": {
+      "domain": "gmail.com",
+      "total_count": 1,
+      "sent_count": 0,
+      "received_count": 1,
+      "unique_senders": 0,
+      "unique_receivers": 1,
+      "category": "Email_Providers",
+      "subcategory": "Google",
+      "first_seen": "2025-01-15T10:30:00Z",
+      "last_seen": "2025-01-15T10:30:00Z",
+      "average_per_day": 1.0,
+      "top_senders": [],
+      "top_receivers": [
+        "user@gmail.com"
+      ]
+    },
+    "microsoft.com": {
+      "domain": "microsoft.com",
+      "total_count": 1,
+      "sent_count": 0,
+      "received_count": 1,
+      "unique_senders": 0,
+      "unique_receivers": 1,
+      "category": "Microsoft_Services",
+      "subcategory": "General",
+      "first_seen": "2025-01-15T10:30:00Z",
+      "last_seen": "2025-01-15T10:30:00Z",
+      "average_per_day": 1.0,
+      "top_senders": [],
+      "top_receivers": [
+        "colleague@microsoft.com"
+      ]
+    },
+    "outreach.com": {
+      "domain": "outreach.com",
+      "total_count": 1,
+      "sent_count": 1,
+      "received_count": 0,
+      "unique_senders": 1,
+      "unique_receivers": 0,
+      "category": "Marketing_Outreach",
+      "subcategory": "Outreach_Platform",
+      "first_seen": "2025-01-15T11:00:00Z",
+      "last_seen": "2025-01-15T11:00:00Z",
+      "average_per_day": 1.0,
+      "top_senders": [
+        "marketing@outreach.com"
+      ],
+      "top_receivers": []
+    },
+    "aws.amazon.com": {
+      "domain": "aws.amazon.com",
+      "total_count": 1,
+      "sent_count": 1,
+      "received_count": 0,
+      "unique_senders": 1,
+      "unique_receivers": 0,
+      "category": "Cloud_Services",
+      "subcategory": "AWS",
+      "first_seen": "2025-01-15T12:00:00Z",
+      "last_seen": "2025-01-15T12:00:00Z",
+      "average_per_day": 1.0,
+      "top_senders": [
+        "noreply@aws.amazon.com"
+      ],
+      "top_receivers": []
+    },
+    "github.com": {
+      "domain": "github.com",
+      "total_count": 1,
+      "sent_count": 1,
+      "received_count": 0,
+      "unique_senders": 1,
+      "unique_receivers": 0,
+      "category": "Technology",
+      "subcategory": "General",
+      "first_seen": "2025-01-15T13:00:00Z",
+      "last_seen": "2025-01-15T13:00:00Z",
+      "average_per_day": 1.0,
+      "top_senders": [
+        "support@github.com"
+      ],
+      "top_receivers": []
+    },
+    "linkedin.com": {
+      "domain": "linkedin.com",
+      "total_count": 1,
+      "sent_count": 1,
+      "received_count": 0,
+      "unique_senders": 1,
+      "unique_receivers": 0,
+      "category": "Social_Media",
+      "subcategory": "General",
+      "first_seen": "2025-01-15T14:00:00Z",
+      "last_seen": "2025-01-15T14:00:00Z",
+      "average_per_day": 1.0,
+      "top_senders": [
+        "notifications@linkedin.com"
+      ],
+      "top_receivers": []
+    }
+  },
+  "domain_relationships": {
+    "company.com": [
+      "microsoft.com",
+      "gmail.com"
+    ],
+    "outreach.com": [
+      "company.com"
+    ],
+    "aws.amazon.com": [
+      "company.com"
+    ],
+    "github.com": [
+      "company.com"
+    ],
+    "linkedin.com": [
+      "company.com"
+    ]
+  }
+}

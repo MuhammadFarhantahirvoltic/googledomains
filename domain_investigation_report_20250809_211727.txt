@@ -1,0 +1,30 @@
+DOMAIN EXTRACTION INVESTIGATION REPORT
+======================================================================
+
+Investigation Date: 2025-08-09 21:17:27.870391
+Total Domains Found: 5787
+
+EXTRACTION METHOD RESULTS:
+  Received domains CSVs: 1 domains
+  Final extraction CSVs: 2899 domains
+  Consolidated CSVs: 2899 domains
+  Comprehensive CSVs: 1 domains
+  JSON files: 5775 domains
+  Text content scan: 20 domains
+
+KEY FINDINGS:
+  1. Initial extraction used limited API calls due to timeouts
+  2. Deep text scanning found 2,792 additional domains
+  3. Some domains were in email bodies, not headers
+  4. JSON files contained user directory domains not in messages
+  5. Rate limiting prevented complete mailbox scanning
+  6. Some extraction scripts timed out before completion
+
+RECOMMENDATIONS:
+  ✓ Use smaller batch sizes to avoid timeouts
+  ✓ Implement checkpoint/resume functionality
+  ✓ Scan email bodies and attachments
+  ✓ Process users in smaller groups
+  ✓ Use multiple API tokens to avoid rate limits
+  ✓ Extract from audit logs if available
+  ✓ Include calendar, contacts, and groups data

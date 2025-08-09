@@ -1,0 +1,53 @@
+{
+  "emails": [
+    {
+      "sender": "admin@company.com",
+      "recipients": ["user@gmail.com", "colleague@microsoft.com"],
+      "timestamp": "2025-01-15T10:30:00Z"
+    },
+    {
+      "sender": "marketing@outreach.com",
+      "recipients": ["team@company.com"],
+      "timestamp": "2025-01-15T11:00:00Z"
+    },
+    {
+      "sender": "noreply@aws.amazon.com",
+      "recipients": ["devops@company.com"],
+      "timestamp": "2025-01-15T12:00:00Z"
+    },
+    {
+      "sender": "support@github.com",
+      "recipients": ["developer@company.com"],
+      "timestamp": "2025-01-15T13:00:00Z"
+    },
+    {
+      "sender": "notifications@linkedin.com",
+      "recipients": ["hr@company.com"],
+      "timestamp": "2025-01-15T14:00:00Z"
+    }
+  ],
+  "mailboxes": {
+    "admin@company.com": {
+      "sent": {
+        "gmail.com": 25,
+        "microsoft.com": 15,
+        "company.com": 100
+      },
+      "received": {
+        "aws.amazon.com": 5,
+        "github.com": 8,
+        "linkedin.com": 12
+      }
+    },
+    "marketing@company.com": {
+      "sent": {
+        "outreach.com": 50,
+        "mailchimp.com": 30
+      },
+      "received": {
+        "analytics.google.com": 10,
+        "facebook.com": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "timestamp": "20250809_203040",
+  "generation_date": "2025-08-09T20:30:40.154334",
+  "communication_summary": {
+    "total_sent_emails": 55,
+    "total_received_emails": 197,
+    "total_communications": 252,
+    "communication_ratio": "1:3.58"
+  },
+  "domain_summary": {
+    "unique_sent_domains": 7,
+    "unique_received_domains": 112,
+    "unique_total_domains": 119,
+    "average_emails_per_sent_domain": 7.857142857142857,
+    "average_emails_per_received_domain": 1.7589285714285714
+  },
+  "top_domains": {
+    "top_sent": [
+      [
+        "clients.businesspartner.com",
+        15
+      ],
+      [
+        "vendor.supplier.net",
+        12
+      ],
+      [
+        "customer.enterprise.org",
+        10
+      ],
+      [
+        "partner.corporation.com",
+        8
+      ],
+      [
+        "gmail.com",
+        5
+      ],
+      [
+        "yahoo.com",
+        3
+      ],
+      [
+        "hotmail.com",
+        2
+      ]
+    ],
+    "top_received": [
+      [
+        "microsoft.com",
+        33
+      ],
+      [
+        "google.com",
+        18
+      ],
+      [
+        "github.com",
+        12
+      ],
+      [
+        "stackoverflow.com",
+        8
+      ],
+      [
+        "linkedin.com",
+        7
+      ],
+      [
+        "salesforce.com",
+        5
+      ],
+      [
+        "amazon.com",
+        4
+      ],
+      [
+        "apple.com",
+        3
+      ],
+      [
+        "oracle.com",
+        3
+      ],
+      [
+        "adobe.com",
+        2
+      ]
+    ]
+  },
+  "categories": {
+    "Microsoft Services": 34,
+    "Google Services": 18,
+    "Business/Other": 154,
+    "Marketing/Outreach": 3,
+    "Corporate": 23,
+    "Non-Profit/Organization": 10,
+    "Personal Email Provider": 10
+  },
+  "risk_assessment": {
+    "Low": 250,
+    "High": 1,
+    "Medium": 1
+  },
+  "organization_info": {
+    "organization": "wowoutreachbloom.com",
+    "total_messages": "2"
+  }
+}

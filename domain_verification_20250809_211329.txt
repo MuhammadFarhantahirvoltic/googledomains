@@ -1,0 +1,8 @@
+DOMAIN EXTRACTION VERIFICATION REPORT
+==================================================
+Timestamp: 2025-08-09 21:13:29.550215
+Consolidated Domains: 2983
+Source File Domains: 2993
+Total Unique Domains: 2993
+Completeness Score: 99.7%
+Missing Domains: 10

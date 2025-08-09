@@ -1,0 +1,7 @@
+admin1@yourdomain.com
+admin2@yourdomain.com
+admin3@yourdomain.com
+admin4@yourdomain.com
+admin5@yourdomain.com
+# Add all 100+ admin emails here, one per line
+# Lines starting with # are ignored
